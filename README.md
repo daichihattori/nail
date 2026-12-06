@@ -248,9 +248,9 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 | Library | 64-bit | 128-bit | 256-bit | 512-bit | 1024-bit |
 |---------|---------|---------|---------|---------|---------|
-| **malachite** | 10 ns | 64 ns | 22 ns | - | - |
-| **nail** | 1 ns | 2 ns | 4 ns | 6 ns | 16 ns |
-| **num-bigint** | 62 ns | 63 ns | 23 ns | - | - |
+| **malachite** | 8 ns | 53 ns | 22 ns | - | - |
+| **nail** | 1 ns | 2 ns | 3 ns | 6 ns | 14 ns |
+| **num-bigint** | 56 ns | 57 ns | 22 ns | - | - |
 | **rug-gmp** | 2 ns | 2 ns | 2 ns | - | - |
 
 ### Addition Performance Summary
@@ -259,24 +259,24 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 - **128-bit**: Fastest is **rug-gmp** (2 ns)
 - **256-bit**: Fastest is **rug-gmp** (2 ns)
 - **512-bit**: Fastest is **nail** (6 ns)
-- **1024-bit**: Fastest is **nail** (16 ns)
+- **1024-bit**: Fastest is **nail** (14 ns)
 
 ## Multiplication Performance
 
 | Library | 64-bit | 128-bit | 256-bit | 512-bit | 1024-bit |
 |---------|---------|---------|---------|---------|---------|
-| **malachite** | 11 ns | 30 ns | 43 ns | - | - |
-| **nail** | 1 ns | 2 ns | 5 ns | 40 ns | 190 ns |
-| **num-bigint** | 56 ns | 30 ns | 44 ns | - | - |
+| **malachite** | 8 ns | 25 ns | 37 ns | - | - |
+| **nail** | 1 ns | 2 ns | 4 ns | 27 ns | 176 ns |
+| **num-bigint** | 49 ns | 29 ns | 37 ns | - | - |
 | **rug-gmp** | 2 ns | 2 ns | 2 ns | - | - |
 
 ### Multiplication Performance Summary
 
 - **64-bit**: Fastest is **nail** (1 ns)
-- **128-bit**: Fastest is **rug-gmp** (2 ns)
+- **128-bit**: Fastest is **nail** (2 ns)
 - **256-bit**: Fastest is **rug-gmp** (2 ns)
-- **512-bit**: Fastest is **nail** (40 ns)
-- **1024-bit**: Fastest is **nail** (190 ns)
+- **512-bit**: Fastest is **nail** (27 ns)
+- **1024-bit**: Fastest is **nail** (176 ns)
 
 
 <!-- BENCHMARK_RESULTS_END -->
